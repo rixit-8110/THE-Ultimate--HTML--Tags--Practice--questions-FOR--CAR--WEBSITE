@@ -1,0 +1,106 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #000000, #1a1a1a);
+    color: #e5e5e5;
+}
+
+/* Main Title */
+h1 {
+    text-align: center;
+    font-size: 2.7rem;
+    font-family: 'Orbitron', sans-serif;
+    color: gold;
+    text-shadow: 0 0 15px gold;
+    margin-bottom: 25px;
+}
+
+/* Section Titles */
+h2 {
+    color: silver;
+    border-left: 5px solid red;
+    padding-left: 10px;
+    margin-top: 30px;
+    font-size: 1.8rem;
+}
+
+h3 {
+    color: #ff3b3b;
+}
+
+/* Ordered List */
+ol li {
+    margin: 15px 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #f5f5f5;
+}
+
+/* Card Style for Details */
+details {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(192,192,192,0.2);
+    border-radius: 12px;
+    padding: 15px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    transition: 0.3s ease;
+}
+
+/* Hover effect */
+details:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px red;
+}
+
+/* Open Glow */
+details[open] {
+    border: 1px solid gold;
+    box-shadow: 0 0 25px gold;
+}
+
+/* Summary Button */
+summary {
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: gold;
+}
+
+/* Paragraph */
+p {
+    line-height: 1.6;
+    color: #d1d5db;
+}
+
+/* Inner Lists */
+ul {
+    margin-left: 20px;
+}
+
+ul li {
+    color: silver;
+}
+
+/* Highlight Engine & Speed */
+h3 + p {
+    color: #ff4d4d;
+    font-weight: bold;
+}
+
+/* Extra Styling for Bottom Section */
+h2 + p {
+    background: rgba(255, 0, 0, 0.1);
+    padding: 10px;
+    border-left: 4px solid red;
+    border-radius: 6px;
+}
+
+/* Smooth Feel */
+* {
+    scroll-behavior: smooth;
+}
